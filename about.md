@@ -16,8 +16,8 @@ permalink: /about/
 <h2>Education</h2>
 <ul>
   <li><strong>Ph.D., Mechanical Engineering and Applied Mechanics</strong> — University of Pennsylvania. Advisor: Robert W. Carpick.</li>
-  <li><strong>Graduate study in Mechanical Engineering</strong> — University of Pennsylvania.</li>
-  <li><strong>Undergraduate study in Mechanical Engineering</strong> — Birla Institute of Technology and Science (BITS) Pilani.</li>
+  <li><strong>M.S., Mechanical Engineering</strong> — University of Pennsylvania.</li>
+  <li><strong>B.S., Mechanical Engineering</strong> — Birla Institute of Technology and Science (BITS) Pilani.</li>
 </ul>
 
 <p>My earlier research included microfluidic studies of sperm-cell locomotion in Newtonian and non-Newtonian fluids. This work developed my interest in the relationship between fluid rheology, biological motion, and transport in confined geometries.</p>
