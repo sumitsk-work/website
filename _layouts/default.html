@@ -11,18 +11,18 @@
   <body>
     <div class="site-shell">
       <header class="site-header">
-        <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <a class="site-name" href="{{ '/' | relative_url }}">Sumit Kumar</a>
         <nav aria-label="Main navigation">
           <a href="{{ '/research/' | relative_url }}">Research</a>
           <a href="{{ '/publications/' | relative_url }}">Publications</a>
-          <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
-          <a href="{{ '/cv/' | relative_url }}">CV</a>
+          <a href="{{ '/news/' | relative_url }}">News</a>
+          <a href="{{ '/about/' | relative_url }}">About</a>
         </nav>
       </header>
       <main id="main-content">{{ content }}</main>
       <footer class="site-footer">
         <span>Sumit Kumar</span>
-        <span>Philadelphia · {{ 'now' | date: "%Y" }}</span>
+        <span>University of Pennsylvania · {{ 'now' | date: "%Y" }}</span>
       </footer>
     </div>
   </body>
