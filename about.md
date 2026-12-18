@@ -5,8 +5,21 @@ permalink: /about/
 ---
 <p class="eyebrow">About</p>
 <h1>Sumit Kumar</h1>
-<p class="lead">Doctoral researcher at the University of Pennsylvania studying the mechanics of interfaces across hard, soft, and biological materials.</p>
-<p>My research lies at the intersection of interfacial mechanics, tribology, rheology, and biomaterials. I am interested in how molecular-scale interactions, surface chemistry, and material structure produce measurable mechanical behavior at larger scales.</p>
-<p>I combine experimental approaches with physical modeling to investigate friction and adhesion at contacting surfaces, the deformation and flow of complex fluids and gels, and the mechanical function of biological interfaces.</p>
-<p>My broader interests include connecting fundamental principles of mechanics to problems in materials science, biology, and engineering.</p>
-<p>Additional biographical details and contact information will be added as the profile is developed.</p>
+<p class="lead">I am a doctoral researcher in Mechanical Engineering and Applied Mechanics at the University of Pennsylvania, working at the intersection of tribology, rheology, interfacial mechanics, and biomaterials.</p>
+
+<p>My research focuses on the physical principles governing the behavior of material interfaces. I am particularly interested in how molecular interactions, surface chemistry, and material structure control friction, adhesion, lubrication, and the deformation of soft and biological materials.</p>
+
+<p>At Penn, my doctoral research in the Carpick Research Group examines the rheology and tribology of mucin-based materials and the mechanics of nanoscale solid contacts. I use experimental techniques alongside analytical and computational models to connect interfacial processes to macroscopic mechanical behavior.</p>
+
+<p>My academic path began at the Birla Institute of Technology and Science (BITS) Pilani, where I worked on fluid mechanics, microfluidics, and active matter. I subsequently pursued graduate study at the University of Pennsylvania, broadening my work into rheology, tribology, polymer physics, and interfacial mechanics.</p>
+
+<h2>Education</h2>
+<ul>
+  <li><strong>Ph.D., Mechanical Engineering and Applied Mechanics</strong> — University of Pennsylvania. Advisor: Robert W. Carpick.</li>
+  <li><strong>Graduate study in Mechanical Engineering</strong> — University of Pennsylvania.</li>
+  <li><strong>Undergraduate study in Mechanical Engineering</strong> — Birla Institute of Technology and Science (BITS) Pilani.</li>
+</ul>
+
+<p>My earlier research included microfluidic studies of sperm-cell locomotion in Newtonian and non-Newtonian fluids. This work developed my interest in the relationship between fluid rheology, biological motion, and transport in confined geometries.</p>
+
+<p>Contact: <a href="mailto:sumitsk@engineering.upenn.edu">sumitsk@engineering.upenn.edu</a>.</p>
