@@ -22,7 +22,7 @@ permalink: /news/
 </div>
 
 <div class="news-item">
-  <p class="pub-meta">2025 · Recognition</p>
+  <p class="pub-meta">Recognition</p>
   <h2>Philadelphia Section STLE Scholarship</h2>
   <p>Received a $2,000 scholarship from the Philadelphia Section of the Society of Tribologists and Lubrication Engineers (STLE) in support of research on the tribological and rheological behavior of mucus and biomimetic materials.</p>
 </div>
