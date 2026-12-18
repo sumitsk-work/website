@@ -78,7 +78,7 @@ p { margin: 0 0 18px; }
 }
 .publication-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: 28px;
   row-gap: 24px;
   margin: 18px 0 34px;
@@ -121,7 +121,15 @@ p { margin: 0 0 18px; }
   color: #56616a;
 }
 .publication-card .pub-note { color: #526b7a; font-style: italic; }
-@media (max-width: 760px) {
+main:has(.publication-grid) {
+  width: min(1180px, calc(100% - 48px));
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 980px) {
+  .publication-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
   .publication-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 420px) {
