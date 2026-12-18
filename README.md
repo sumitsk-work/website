@@ -22,3 +22,6 @@ The GitHub Actions workflow in `.github/workflows/pages.yml` builds the Jekyll s
 - Replace the CV placeholder with a link to a PDF once supplied.
 
 Content is intentionally conservative: no publication metadata, awards, or contact details have been invented.
+
+
+Deployment trigger: workflow configuration verified; this commit triggers the Pages build.
