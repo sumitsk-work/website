@@ -1,0 +1,30 @@
+title: "Sumit Kumar"
+description: "Research in interfacial mechanics, tribology, rheology, and biomaterials."
+url: "https://sumitsk-work.github.io"
+baseurl: "/website"
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+collections:
+  publications:
+    output: true
+  projects:
+    output: true
+defaults:
+  - scope:
+      path: ""
+      type: "publications"
+    values:
+      layout: "publication"
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
