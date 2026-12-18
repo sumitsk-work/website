@@ -1,0 +1,63 @@
+:root {
+  --ink: #20252b;
+  --muted: #68727d;
+  --line: #e5e8eb;
+  --link: #245f85;
+  --paper: #fff;
+  --measure: 760px;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+.site-shell { width: min(var(--measure), calc(100% - 48px)); margin: 0 auto; }
+.site-header {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 24px; padding: 30px 0 22px; border-bottom: 1px solid var(--line);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.site-name { color: var(--ink); font-size: 16px; font-weight: 700; text-decoration: none; letter-spacing: -.02em; }
+nav { display: flex; flex-wrap: wrap; gap: 19px; }
+nav a { color: var(--muted); font-size: 12px; text-decoration: none; }
+nav a:hover, a:hover { color: #123e5b; text-decoration: underline; }
+a { color: var(--link); text-underline-offset: 3px; }
+main { padding: 68px 0 76px; min-height: 65vh; }
+h1, h2, h3 { color: var(--ink); font-weight: 400; line-height: 1.2; }
+h1 { max-width: 700px; margin: 8px 0 23px; font-size: clamp(36px, 6vw, 53px); letter-spacing: -.045em; }
+h1 em { color: #526b7a; font-weight: 400; }
+h2 { margin: 0 0 12px; font-size: 25px; letter-spacing: -.025em; }
+p { margin: 0 0 18px; }
+.eyebrow { margin: 0 0 12px; color: var(--muted); font: 11px/1.4 Arial, Helvetica, sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+.lead { max-width: 690px; color: #4b5660; font-size: 21px; line-height: 1.55; }
+.intro { padding-bottom: 55px; }
+.intro-links { margin-top: 28px; font: 13px Arial, Helvetica, sans-serif; }
+.intro-links span { margin: 0 10px; color: #aab0b5; }
+.home-section { max-width: 690px; padding: 25px 0 27px; border-top: 1px solid var(--line); }
+.text-link { font: 13px Arial, Helvetica, sans-serif; text-decoration: none; }
+.interest-list { margin: 12px 0 0; padding-left: 21px; }
+.interest-list li { margin: 7px 0; }
+.notice { margin-top: 30px; padding: 14px 17px; border-left: 2px solid #a8bac5; background: #f7f9fa; color: #56616a; font-size: 14px; }
+.research-block { max-width: 690px; margin-top: 37px; }
+.research-block h2 { font-size: 22px; }
+.publication { margin-bottom: 30px; }
+.pub-authors, .pub-meta { color: var(--muted); font-size: 15px; }
+.site-footer {
+  display: flex; justify-content: space-between; gap: 20px;
+  padding: 17px 0 28px; border-top: 1px solid var(--line);
+  color: #899198; font: 11px Arial, Helvetica, sans-serif;
+}
+@media (max-width: 600px) {
+  .site-shell { width: min(100% - 36px, var(--measure)); }
+  .site-header { display: block; padding-top: 23px; }
+  nav { margin-top: 15px; gap: 15px; }
+  main { padding: 48px 0 58px; }
+  .lead { font-size: 19px; }
+  .site-footer { display: block; }
+  .site-footer span { display: block; margin: 4px 0; }
+}
