@@ -35,6 +35,12 @@ permalink: /news/
 </div>
 
 <div class="news-item">
+  <p class="pub-meta">Conference presentations</p>
+  <h2>Research presentations</h2>
+  <p>Presented research at the Gordon Research Conference on Tribology and meetings of the American Physical Society Division of Fluid Dynamics.</p>
+</div>
+
+<div class="news-item">
   <p class="pub-meta">2024 · Fellowships</p>
   <h2>Graduate fellowships at Penn</h2>
   <p>Recognized with the Joseph A. Ganster, Jr. and Julia A. Ganster Engineering Fellowship and the Penn Graduate Fellowship.</p>
