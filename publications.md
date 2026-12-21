@@ -5,7 +5,6 @@ permalink: /publications/
 ---
 <p class="eyebrow">Research output</p>
 <h1>Publications</h1>
-<p class="lead">Selected publications in mucin mechanics, biomaterials, tribology, and fluid mechanics.</p>
 
 <h2 class="pub-year">2026</h2>
 <div class="publication-grid">
